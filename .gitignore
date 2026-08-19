@@ -1,0 +1,9 @@
+# Junk files Windows and macOS scatter into folders
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor scratch
+.vscode/
+*.swp
+*~
